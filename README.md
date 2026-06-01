@@ -2,7 +2,7 @@ yamura.dev / currently learning JS (intermediate) and cybersecurity.
 
 ## Projects
 
-- **[brailk](https://vwc.yamura.dev)** / Flemish math notation to Typst converter
+- **[brailk](https://vwc.yamura.dev)** / Flemish math notation to LaTeX converter using WASM compiled from Rust
 - **[Packscaler](https://github.com/Yxmura/Packscaler)** / Minecraft texture pack upscaler/downscaler
 - **[Renderdragon](https://github.com/Yxmura/renderdragon)** / Tools for Minecraft content creators
 - **[Situation to idiom AI](https://www.yamura.dev/blog/from-6-to-a-custom-llm-building-a-bilingual-idiom-model)** / Finetune with custom dataset to provide the corresponding idiom for a situation
