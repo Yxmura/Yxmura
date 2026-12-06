@@ -1,4 +1,4 @@
-yamura.dev / currently learning JS (intermediate) and cybersecurity.
+yamura.dev / currently learning AI and cybersecurity.
 
 ## Projects
 
